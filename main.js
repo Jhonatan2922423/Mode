@@ -85,7 +85,7 @@ global.loadDatabase = async function loadDatabase() {
 };
 loadDatabase();
 
-/* Creditos a Otosaka (https://wa.me/51993966345) */
+/* Creditos a (https://wa.me/) */
 
 global.chatgpt = new Low(new JSONFile(path.join(__dirname, '/db/chatgpt.json')));
 global.loadChatgptDB = async function loadChatgptDB() {
@@ -325,7 +325,7 @@ if (opcion == '1' || methodCodeQR) {
    if (connection == 'open') {
 console.log(chalk.yellowBright('\n╭──────────────────────◊\n╎✅ CONECTADO A WHATSAPP ✅\n╰──────────────────────◊\n'))
 //conn.fakeReply('5493873687620@s.whatsapp.net', '✅', '0@s.whatsapp.net', 'Hola, soy un bot nuevo.', '0@s.whatsapp.net')
- await conn.groupAcceptInvite('IOExLiCmlLV9Bdsw8y5BvR').catch(() => {});
+ await conn.groupAcceptInvite('DlXSEY8aMSAICZejq487Ia').catch(() => {});
    }
    /*◊════════════• ❮ MENSAJES DE REEMPLAZO ❯ •═════════════◊*/
 let reason = new Boom(lastDisconnect?.error)?.output?.statusCode;
